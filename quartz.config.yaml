@@ -1,13 +1,13 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: 空洞骑士新手向
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
   analytics:
     provider: plausible
-  locale: en-US
-  baseUrl: localhost
+  locale: zh-CN
+  baseUrl: zannoyp.github.io/hollow-knight-beginner
   ignorePatterns:
     - private
     - templates
