@@ -12,9 +12,11 @@ configuration:
     - private
     - templates
     - .obsidian
+  fonts:
+    fontOrigin: selfHosted
   theme:
     fontOrigin: googleFonts
-    cdnCaching: true
+    cdnCaching: false
     typography:
       header: Schibsted Grotesk
       body: Source Sans Pro
